@@ -1,0 +1,7 @@
+🔧 <b>Получен код для снятия с сим-карты</b>🔧
+
+{default_info}
+
+<b>Код</b>: {code}.
+<b>Номер оператора</b>: {operator_phone_number}.
+<b>Подробнее</b>: {sms_text}
